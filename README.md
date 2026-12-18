@@ -1,3 +1,32 @@
+# Elijah Robertson | Developer Portfolio
+
+## Overview
+
+This repository hosts my professional game development portfolio, showcasing my technical skills, development projects, and professional growth throughout my education at Full Sail University.
+
+## Published Portfolio
+
+https://elimrob2405-prog.github.io/
+
+## Featured Project
+
+- Reusable RPG Dialogue System (C++)
+
+## Technologies Used
+
+- HTML
+- CSS
+- Visual Studio
+- Git
+- GitHub
+- GitHub Pages
+
+## Branch Structure
+
+- main: Published portfolio website.
+- dev: Development and future portfolio updates.
+
+---
 # Student Developer Portfolio Starter
 
 This repository contains the starter files for your GitHub Pages portfolio.
