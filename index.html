@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student developer portfolio">
+    <title>Elijah Robertson | Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="site-title" href="#home">Elijah Robertson</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div>
+                    <p class="eyebrow">Student Developer Portfolio</p>
+                    <h1>Hello, I’m <span>Elijah Robertson</span>.</h1>
+                    <p class="hero-text">
+                        I am a Game Development student at Full Sail University with a passion for gameplay systems, artificial intelligence, and software architecture.
+                        I enjoy developing reusable systems that support immersive and interactive experiences. My goal is to create games that encourage exploration, discovery, and meaningful player choice.
+                    </p>
+                    <div class="button-row">
+                        <a class="button primary" href="#projects">View My Projects</a>
+                        <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                    </div>
+                </div>
+
+                <img class="profile-image" src="images/profile.png" alt="Portrait of Elijah Robertson">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container narrow">
+                <p class="section-label">About Me</p>
+                <h2>Who I Am as a Developer</h2>
+                <p>
+                    I am currently pursuing a degree in Game Development at Full Sail University. My interests center on gameplay programming, artificial intelligence, and the development of reusable software systems. I particularly enjoy creating systems that allow characters and environments to respond dynamically to player decisions.
+
+                    Throughout my education, I have strengthened my understanding of object-oriented programming, software architecture, debugging, and version control. I am currently focused on improving my ability to develop reliable, scalable, and maintainable software independently.
+
+                    My long-term career goal is to establish an independent game development studio dedicated to creating immersive worlds that encourage exploration, discovery, and meaningful player choice.
+                </p>
+
+                <div class="skills-grid">
+                    <article class="info-card">
+                        <h3>Languages</h3>
+                        <p>C++, HTML, CSS</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Tools</h3>
+                        <p>Visual Studio, Git, GitHub, GitHub Projects</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Technical Skills</h3>
+                        <p>Object-Oriented Programming, Classes and Objects, Pointers, References, Vectors, File I/O, Exception Handling, Input Validation, Debugging, Software Testing, Version Control, Branching and Merging, Pull Requests, Technical Documentation, Program Planning</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section alternate-background">
+            <div class="container">
+                <p class="section-label">Featured Work</p>
+                <h2>Projects</h2>
+                <p class="section-intro">
+                    Explore my development projects, the systems behind them, and the challenges that shaped their development.
+                </p>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <img src="images/dialogue-system.png" alt="RPG dialogue system demonstrating player recognition and behavioral consequences">
+                        <p>Dynamic dialogue and player recognition within a session.</p>
+                        <img src="images/dialogue-persistence.png"
+                             alt="NPC remembering a hostile player across application sessions"
+                             style="width: 45%; margin: 0 auto;">
+                        <p>Persistent NPC memory following an application restart.</p>
+                        <div class="project-content">
+                            <p class="project-type">C++ Console Application</p>
+                            <h3>Reusable RPG Dialogue System</h3>
+                            <p>
+                                A C++ console-based dialogue system designed to support dynamic interactions between players and non-player characters (NPCs). Players can engage in branching conversations, identify themselves, and influence character responses through their decisions. The system uses persistent interaction history to allow NPCs to remember previous encounters across application sessions. Its primary goal is to establish a reusable foundation for immersive RPG interactions.
+                            </p>
+
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Interactive branching dialogue</li>
+                                <li>Player identification and recognition</li>
+                                <li>Dynamic responses to hostile interactions</li>
+                                <li>Persistent NPC memory and interaction history</li>
+                                <li>File-based saving and loading</li>
+                                <li>User input validation and error handling</li>
+                            </ul>
+
+                            <h4>What I Learned</h4>
+                            <p>
+                                One of my greatest challenges was implementing persistent NPC memory while maintaining a reusable dialogue system. I initially struggled with preserving interaction history and ensuring that changes to entity data remained consistent throughout the application. By restructuring entity management, implementing pointers, and introducing file-based saving and loading, I successfully retained player identities and previous interactions across application sessions. This project strengthened my understanding of object-oriented programming, debugging, input validation, and software architecture. More importantly, I learned the value of designing reusable systems that can be expanded and integrated into future game development projects.
+                            </p>
+
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/elimrob2405-prog/Portfolio-Project-FS" target="_blank" rel="noopener">View Repository</a>
+                                <a class="text-link" href="https://youtu.be/uDzbNxA75BE" target="_blank" rel="noopener">Watch Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="images/Coming Soon.png" alt="Coming soon!">
+                        <div class="project-content">
+                            <p class="project-type">Additional Project</p>
+                            <h3>Coming Soon!</h3>
+                            <p>
+                                New Projects!
+                            </p>
+
+                            <!--<h4>Key Features</h4>
+    <ul>
+        <li>Describe one major feature.</li>
+        <li>Describe another major feature.</li>
+        <li>Describe a technical improvement.</li>
+    </ul>
+
+    <h4>What I Learned</h4>
+    <p>
+        Explain how this project demonstrates your growth as a developer.
+    </p>
+
+    <div class="project-links">
+        <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
+        <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
+    </div>
+         -->
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container narrow contact-section">
+                <p class="section-label">Contact</p>
+                <h2>Let’s Connect</h2>
+                <p>
+                    I welcome opportunities to connect with fellow developers, industry professionals, and potential collaborators. Feel free to reach out through the professional channels below.
+                </p>
+
+                <div class="contact-links">
+                    <a class="button primary" href="https://github.com/elimrob2405-prog" target="_blank" rel="noopener">GitHub</a>
+                    <a class="button secondary" href="mailto:elimrob2405@gmail.com">Professional Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Elijah Robertson. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
+        </div>
+    </footer>
+</body>
+</html>
